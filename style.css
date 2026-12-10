@@ -278,3 +278,153 @@ a {
     height: 41px;
   }
 }
+
+
+
+
+
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+  width: 100%;
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  overflow: hidden;
+  padding: 55px 0;
+}
+
+.hero-container {
+  width: min(100% - 48px, 1110px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.hero-content {
+  max-width: 480px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(38px, 4.2vw, 54px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  color: #333333;
+  margin: 0 0 22px;
+}
+
+.hero-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #666666;
+  margin: 0 0 30px;
+  max-width: 440px;
+}
+
+.hero-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 52px;
+  padding: 0 32px;
+  background: #4762ff;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 5px;
+  transition: background 0.25s ease,
+              transform 0.25s ease;
+}
+
+.hero-btn:hover {
+  background: #354fd8;
+  transform: translateY(-2px);
+}
+
+.hero-image-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 940px) {
+
+  .hero {
+    min-height: auto;
+    padding: 55px 0 40px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .hero-image {
+    max-width: 100%;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+
+  .hero {
+    padding: 40px 0 30px;
+  }
+
+  .hero-container {
+    width: calc(100% - 32px);
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 34px;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .hero-btn {
+    width: 100%;
+  }
+
+  .hero-image-wrapper {
+    width: 100%;
+  }
+}
