@@ -6,3 +6,48 @@ menuButton.addEventListener('click', () => {
   menuButton.setAttribute('aria-expanded', String(isOpen));
   menuButton.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
 });
+
+let slideIndex = 0;
+
+const track = document.getElementById('galleryTrack');
+const gallery = document.querySelector('.gallery-container');
+const dots = document.querySelectorAll('.dot');
+const totalSlides = document.querySelectorAll('.gallery-slide').length;
+
+function showSlide(index) {
+  if (!track || totalSlides === 0) return;
+
+  slideIndex = (index + totalSlides) % totalSlides;
+  track.style.transform = `translateX(-${slideIndex * 100}%)`;
+
+  dots.forEach((dot, i) => {
+    dot.classList.toggle('active', i === slideIndex);
+  });
+}
+
+function currentSlide(index) {
+  showSlide(index);
+}
+
+let startX = 0;
+let isDragging = false;
+
+if (gallery) {
+  gallery.addEventListener('pointerdown', (event) => {
+    startX = event.clientX;
+    isDragging = true;
+  });
+
+  gallery.addEventListener('pointerup', (event) => {
+    if (!isDragging) return;
+
+    const difference = event.clientX - startX;
+    if (difference < -40) showSlide(slideIndex + 1);
+    if (difference > 40) showSlide(slideIndex - 1);
+    isDragging = false;
+  });
+
+  gallery.addEventListener('pointercancel', () => {
+    isDragging = false;
+  });
+}
