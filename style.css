@@ -278,3 +278,260 @@ a {
     height: 41px;
   }
 }
+
+
+
+
+/* ================= SHARED CONTAINER ================= */
+
+.container {
+  width: min(100% - 32px, 1110px);
+  margin-inline: auto;
+}
+
+/* ================= SHARED BUTTON ================= */
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 32px;
+  background: var(--blue);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.btn:hover {
+  background: var(--blue-hover);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
+
+.btn-large {
+  min-height: 52px;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+  width: 100%;
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  overflow: hidden;
+  padding: 55px 0;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero-content {
+  max-width: 480px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: clamp(38px, 4.5vw, 64px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  color: var(--text);
+  margin: 0 0 22px;
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #666666;
+  margin: 0 0 30px;
+  max-width: 440px;
+}
+
+.hero-image-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ================= TABLET & DESKTOP ================= */
+
+@media (min-width: 600px) {
+
+  .hero-container {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 35px;
+  }
+
+  .hero-image-wrapper {
+    width: calc(100% + max(16px, (100vw - 1110px) / 2));
+    justify-content: flex-end;
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 760px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 599px) {
+
+  .hero {
+    min-height: auto;
+    padding: 40px 0 30px;
+  }
+
+  .hero-container {
+    gap: 35px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: clamp(34px, 8vw, 42px);
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .hero-btn {
+    width: 100%;
+  }
+
+  .hero-image-wrapper {
+    width: 100%;
+  }
+
+  .hero-image {
+    max-width: 100%;
+  }
+}
+
+/* ================= SERVICES SECTION ================= */
+
+.services-section {
+  padding: 72px 0;
+  background: #ffffff;
+}
+
+.services-heading {
+  max-width: 680px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.services-heading h2 {
+  margin: 0 0 14px;
+  color: var(--text);
+  font-size: clamp(30px, 3.5vw, 42px);
+  line-height: 1.2;
+}
+
+.services-heading p {
+  margin: 0;
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.service-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(140px, 0.9fr);
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  padding: 24px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.service-content h3 {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 19px;
+  line-height: 1.35;
+}
+
+.service-content p {
+  margin: 0;
+  color: #666666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.service-card img {
+  display: block;
+  width: 100%;
+  max-height: 190px;
+  object-fit: contain;
+}
+
+@media (max-width: 760px) {
+  .services-section {
+    padding: 56px 0;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .services-section {
+    padding: 44px 0;
+  }
+
+  .services-heading {
+    margin-bottom: 28px;
+  }
+
+  .service-card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .service-card img {
+    max-height: 180px;
+  }
+}
