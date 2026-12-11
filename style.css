@@ -438,3 +438,262 @@ a {
     max-width: 100%;
   }
 }
+
+
+
+
+
+
+
+
+
+/* ========================================
+   SERVICES SECTION
+======================================== */
+
+.services-section {
+  width: 100%;
+  padding: 46px 0 42px;
+  background: #ffffff;
+}
+
+.services-section > .container,
+.about-section > .container {
+  max-width: 824px;
+}
+
+.services-heading {
+  max-width: 500px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.services-heading h2 {
+  font-size: clamp(24px, 2.6vw, 29px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text, #333333);
+  margin: 0 0 6px;
+}
+
+.services-heading p {
+  font-size: 12px;
+  line-height: 1.35;
+  color: #777777;
+  margin: 0;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.service-card {
+  position: relative;
+  min-height: 210px;
+  padding: 22px;
+  background: #f3f5f9;
+  border-radius: 5px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  transition: transform 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+}
+
+.service-content {
+  position: relative;
+  z-index: 2;
+  max-width: 54%;
+}
+
+.service-card h3 {
+  max-width: 200px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text, #333333);
+  margin: 0 0 8px;
+}
+
+.service-card p {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #777777;
+  margin: 0;
+}
+
+.service-card img {
+  position: absolute;
+  width: 50%;
+  height: 90%;
+  right: 0;
+  bottom: 0;
+  object-fit: contain;
+  object-position: right bottom;
+}
+
+
+/* ========================================
+   ABOUT SECTION
+======================================== */
+
+.about-section {
+  width: 100%;
+  padding: 28px 0 64px;
+  background: #ffffff;
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 34px;
+}
+
+.about-content {
+  max-width: 430px;
+}
+
+.about-title {
+  font-size: clamp(26px, 2.8vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text, #333333);
+  margin: 0 0 12px;
+}
+
+.about-content p {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #777777;
+  margin: 0 0 8px;
+}
+
+
+/* ========================================
+   ABOUT BRAND LOGOS
+======================================== */
+
+.about-logos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  justify-items: center;
+  gap: 8px 18px;
+}
+
+.about-logos img {
+  display: block;
+  width: 130px;
+  height: 76px;
+  object-fit: contain;
+}
+
+.about-logos .brand-volvo {
+  width: 88px;
+}
+
+.about-logos .brand-man {
+  grid-column: 1 / -1;
+  width: 110px;
+}
+
+.about-logos .brand-renault {
+  grid-column: 2;
+  width: 90px;
+}
+
+
+/* ========================================
+   TABLET & DESKTOP
+======================================== */
+
+@media (min-width: 760px) {
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+
+  .service-card {
+    min-height: clamp(165px, 26vw, 210px);
+  }
+
+}
+
+@media (min-width: 760px) {
+  .about-container {
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: 36px;
+    align-items: start;
+  }
+
+  .about-logos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 599px) {
+
+  .services-section {
+    padding: 38px 0 30px;
+  }
+
+  .services-heading {
+    margin-bottom: 25px;
+  }
+
+  .services-heading h2 {
+    font-size: 25px;
+  }
+
+  .service-card {
+    min-height: 155px;
+    padding: 16px;
+  }
+
+  .service-card h3 {
+    font-size: 15px;
+  }
+
+  .service-card p {
+    font-size: 12px;
+  }
+
+  .about-section {
+    padding: 24px 0 44px;
+  }
+
+  .about-container {
+    gap: 30px;
+  }
+
+  .about-title {
+    font-size: 25px;
+  }
+
+  .about-content p {
+    font-size: 13px;
+  }
+
+  .about-logos {
+    gap: 20px;
+  }
+
+  .about-logos img {
+    max-width: 105px;
+    height: 65px;
+  }
+
+}
