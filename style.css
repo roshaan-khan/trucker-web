@@ -445,3 +445,155 @@ a {
     height: 46px;
   }
 }
+
+/* ===== TRUCK FOOTER SECTION ===== */
+
+.truck-footer {
+  width: 100%;
+  background: #151515;
+  color: #ffffff;
+  border-bottom: 3px solid #168bff;
+  padding: 44px 0 0;
+  font-family: Arial, sans-serif;
+}
+
+.truck-footer-container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 10px 48px;
+  display: grid;
+  grid-template-columns: 1.05fr 1.05fr 1.25fr 1.1fr;
+  column-gap: 55px;
+  align-items: start;
+}
+
+.truck-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  border-bottom: 1px solid #ffffff;
+  padding-bottom: 2px;
+}
+
+.truck-footer-euro {
+  color: #4965ff;
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1;
+}
+
+.truck-footer-service {
+  color: #ffffff;
+  font-size: 8px;
+  line-height: 9px;
+  margin-left: 4px;
+  font-weight: 600;
+}
+
+.truck-footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.truck-footer-column h3 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.truck-footer-column a {
+  color: #eeeeee;
+  text-decoration: none;
+  font-size: 12px;
+  line-height: 20px;
+  transition: color 0.3s ease;
+}
+
+.truck-footer-column a:hover {
+  color: #4965ff;
+}
+
+.truck-footer-contact > a {
+  margin-bottom: 1px;
+}
+
+.truck-footer-column .truck-footer-icon-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  white-space: nowrap;
+}
+
+.truck-footer-icon-link svg {
+  width: 14px;
+  height: 14px;
+  min-width: 14px;
+  fill: #ffffff;
+}
+
+.truck-footer-bottom {
+  max-width: 1160px;
+  width: 100%;
+  margin: 0 auto;
+  border-top: 1px solid #303030;
+  padding: 17px 10px 18px;
+}
+
+.truck-footer-bottom p {
+  color: #bdbdbd;
+  font-size: 10px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .truck-footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 25px;
+    padding: 35px 25px;
+  }
+
+  .truck-footer-bottom {
+    padding: 17px 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .truck-footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 15px;
+    padding: 30px 18px;
+  }
+
+  .truck-footer-euro {
+    font-size: 24px;
+  }
+
+  .truck-footer-column h3 {
+    font-size: 14px;
+  }
+
+  .truck-footer-column a {
+    font-size: 11px;
+    white-space: normal;
+  }
+
+  .truck-footer-column .truck-footer-icon-link {
+    white-space: normal;
+    align-items: flex-start;
+  }
+
+  .truck-footer-bottom {
+    padding: 15px 18px;
+  }
+}
+
+@media (max-width: 350px) {
+  .truck-footer-container {
+    grid-template-columns: 1fr;
+  }
+}
