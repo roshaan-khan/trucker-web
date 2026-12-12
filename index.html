@@ -11,7 +11,7 @@
 </head>
 <body>
 
-  <header class="truck-header">
+  <header class="truck-header" id="top">
     <div class="truck-header-inner">
 
       <div class="truck-topbar">
@@ -69,6 +69,92 @@
       </nav>
     </div>
   </header>
+
+  <!-- QUESTIONS / CONTACT SECTION -->
+  <section class="truck-question-section" id="contacts">
+    <div class="truck-question-overlay">
+      <div class="truck-question-content">
+        <div class="truck-question-form-card">
+          <h2>Остались<br>вопросы?</h2>
+          <p>
+            Оставьте свои контактные данные,
+            и мы свяжемся с вами в ближайшее время.
+          </p>
+          <form class="truck-question-form">
+            <input type="text" name="name" placeholder="Имя" aria-label="Имя" required>
+            <input type="tel" name="phone" placeholder="Номер телефона" aria-label="Номер телефона" required>
+            <button type="submit">Отправить</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="truck-footer">
+    <div class="truck-footer-container">
+      <div class="truck-footer-logo">
+        <a href="#top" class="truck-footer-brand" aria-label="EURO Truck Service — наверх">
+          <span class="truck-footer-euro">EURO</span>
+          <span class="truck-footer-service">TRUCK<br>SERVICE</span>
+        </a>
+      </div>
+
+      <div class="truck-footer-column">
+        <h3>Главная</h3>
+        <a href="#top">Это мы</a>
+        <a href="#top">Кто мы</a>
+        <a href="#top">Почему мы?</a>
+        <a href="#contacts">Остались вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+
+      <div class="truck-footer-column truck-footer-contact">
+        <h3>Контакты</h3>
+        <a href="tel:+77088028888">+7 (708) 802 88 88</a>
+        <a href="tel:+77088038888">+7 (708) 803 88 88</a>
+        <a href="tel:+77085151518">+7 (708) 51 51 518</a>
+        <a href="tel:+77005151518">+7 (700) 51 51 518</a>
+        <a href="https://wa.me/77088028888" class="truck-footer-icon-link" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.8c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.3.2-.4.6-1.1.1-.2 0-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.1s.9 2.4 1 2.6a9.2 9.2 0 0 0 3.7 3.2c1.4.6 2 .7 2.7.6.4-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.1-.4-.2Z"/>
+          </svg>
+          WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8F%D0%BB%D1%8F%D0%BB%D1%8F%2069" class="truck-footer-icon-link" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/>
+          </svg>
+          г. Бишкек, ул. Лаляля 69
+        </a>
+      </div>
+
+      <div class="truck-footer-column truck-footer-social">
+        <h3>Следите за нами</h3>
+        <a href="https://github.com/roshaan-khan/trucker-web" class="truck-footer-icon-link" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.88c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.82c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.86v2.76c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/>
+          </svg>
+          GitHub
+        </a>
+        <a href="https://www.facebook.com/truck_service_oficIal" class="truck-footer-icon-link" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.3c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/>
+          </svg>
+          truck_service_oficIal
+        </a>
+        <a href="https://www.instagram.com/truck_service_ofIcial/" class="truck-footer-icon-link" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.5-3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/>
+          </svg>
+          truck_service_ofIcial
+        </a>
+      </div>
+    </div>
+
+    <div class="truck-footer-bottom">
+      <p>Copyright © Truck Services 2022. All rights reserved.</p>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 
