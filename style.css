@@ -278,3 +278,170 @@ a {
     height: 41px;
   }
 }
+
+/* ===== TRUCK QUESTION SECTION ===== */
+
+.truck-question-section {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #edf1f7;
+}
+
+.truck-question-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  background:
+    linear-gradient(90deg, rgba(5, 17, 30, 0.02), rgba(5, 17, 30, 0.02)),
+    url("./6a4c650b41c9186e8db49fd87b925cdf966c004f (1).jpg");
+  background-size: cover;
+  background-position: center 18%;
+  background-repeat: no-repeat;
+  transform: scaleX(-1);
+}
+
+.truck-question-overlay {
+  width: 100%;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  padding: 48px 20px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+}
+
+.truck-question-content {
+  width: 100%;
+  max-width: 1110px;
+  margin: auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.truck-question-form-card {
+  width: 342px;
+  min-height: 310px;
+  background: #ffffff;
+  padding: 32px 38px 28px;
+  border: 2px solid #4c60f5;
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.truck-question-form-card h2 {
+  margin: 0 0 12px;
+  font-size: 32px;
+  line-height: 1.12;
+  font-weight: 800;
+  color: #252525;
+}
+
+.truck-question-form-card p {
+  margin: 0 0 18px;
+  font-size: 11px;
+  line-height: 1.55;
+  color: #777777;
+}
+
+.truck-question-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.truck-question-form input {
+  width: 100%;
+  height: 42px;
+  border: 1px solid #e7e9f5;
+  outline: none;
+  border-radius: 5px;
+  padding: 0 15px;
+  font-size: 14px;
+  background: #f2f3ff;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.truck-question-form input:focus {
+  border-color: #4c62ff;
+  background: #ffffff;
+}
+
+.truck-question-form button {
+  width: 100%;
+  height: 42px;
+  border: none;
+  border-radius: 5px;
+  background: #4c60f5;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.truck-question-form button:hover {
+  background: #3449df;
+}
+
+@media (max-width: 768px) {
+  .truck-question-section::before {
+    background-position: 50% center;
+  }
+
+  .truck-question-overlay {
+    padding: 40px 20px;
+  }
+
+  .truck-question-content {
+    justify-content: center;
+  }
+
+  .truck-question-form-card {
+    width: 100%;
+    max-width: 390px;
+    padding: 28px 22px;
+  }
+
+  .truck-question-form-card h2 {
+    font-size: 29px;
+  }
+}
+
+@media (max-width: 480px) {
+  .truck-question-section,
+  .truck-question-overlay {
+    min-height: 500px;
+  }
+
+  .truck-question-section::before {
+    background-position: 62% center;
+  }
+
+  .truck-question-overlay {
+    padding: 30px 16px;
+  }
+
+  .truck-question-form-card {
+    padding: 25px 18px;
+  }
+
+  .truck-question-form-card h2 {
+    font-size: 27px;
+  }
+
+  .truck-question-form-card p {
+    font-size: 12px;
+  }
+
+  .truck-question-form input,
+  .truck-question-form button {
+    height: 46px;
+  }
+}
