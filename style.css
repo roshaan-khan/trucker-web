@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -22,7 +23,7 @@ a {
   text-decoration: none;
 }
 
-/* Header */
+/* ================= HEADER ================= */
 
 .truck-header {
   width: 100%;
@@ -34,7 +35,7 @@ a {
   margin: 0 auto;
 }
 
-/* Topbar */
+/* ================= TOPBAR ================= */
 
 .truck-topbar {
   min-height: 57px;
@@ -79,7 +80,7 @@ a {
   white-space: nowrap;
 }
 
-/* Main Navigation */
+/* ================= MAIN NAVIGATION ================= */
 
 .truck-mainnav {
   min-height: 76px;
@@ -123,7 +124,7 @@ a {
   color: var(--blue);
 }
 
-/* Call Button */
+/* ================= CALL BUTTON ================= */
 
 .truck-call-btn {
   display: inline-flex;
@@ -148,7 +149,7 @@ a {
   transform: translateY(-1px);
 }
 
-/* Hamburger Menu */
+/* ================= HAMBURGER MENU ================= */
 
 .truck-menu-toggle {
   display: none;
@@ -169,7 +170,7 @@ a {
   transition: 0.2s ease;
 }
 
-/* Keyboard Accessibility */
+/* ================= ACCESSIBILITY ================= */
 
 .truck-navlinks a:focus-visible,
 .truck-call-btn:focus-visible,
@@ -179,107 +180,7 @@ a {
   outline-offset: 4px;
 }
 
-/* Tablet and Mobile */
-
-@media (max-width: 940px) {
-
-  .truck-header-inner {
-    width: min(100% - 32px, 1110px);
-  }
-
-  .truck-topbar {
-    grid-template-columns: 1fr 1fr;
-    padding: 8px 0;
-  }
-
-  .truck-info {
-    padding: 5px 10px;
-  }
-
-  .truck-phone {
-    grid-column: 1 / -1;
-    justify-content: flex-start;
-    padding-left: 10px;
-    border-left: 0;
-  }
-
-  .truck-mainnav {
-    min-height: 70px;
-    flex-wrap: wrap;
-    position: relative;
-    padding: 12px 0 0;
-  }
-
-  .truck-menu-toggle {
-    display: block;
-    margin-left: auto;
-  }
-
-  .truck-navlinks {
-    display: none;
-    flex: 0 0 100%;
-    order: 3;
-    width: 100%;
-    margin: 0;
-    padding: 8px 0 18px;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0;
-  }
-
-  .truck-navlinks.is-open {
-    display: flex;
-  }
-
-  .truck-navlinks li {
-    width: 100%;
-  }
-
-  .truck-navlinks a {
-    display: block;
-    width: 100%;
-    padding: 12px 2px;
-    border-top: 1px solid #f0f0f0;
-  }
-
-  .truck-call-btn {
-    order: 4;
-    margin: 0 0 12px;
-    width: 100%;
-  }
-}
-
-/* Small Mobile */
-
-@media (max-width: 480px) {
-
-  .truck-header-inner {
-    width: calc(100% - 24px);
-  }
-
-  .truck-topbar {
-    grid-template-columns: 1fr;
-  }
-
-  .truck-info + .truck-info {
-    border-left: 0;
-  }
-
-  .truck-info {
-    padding-left: 4px;
-  }
-
-  .truck-phone {
-    grid-column: auto;
-  }
-
-  .truck-brand img {
-    width: 180px;
-    height: 41px;
-  }
-}
-
-/* ================= ABOUT SECTION ================= */
+/* ================= CONTAINER ================= */
 
 .container {
   width: min(100% - 32px, 1110px);
@@ -430,8 +331,10 @@ a {
   object-position: right bottom;
 }
 
+/* ================= ABOUT SECTION ================= */
+
 .about-section {
-  padding: 72px 0;
+  padding: 56px 0;
   background: #ffffff;
 }
 
@@ -481,7 +384,131 @@ a {
   object-fit: contain;
 }
 
+/* ================= LOCATION SECTION ================= */
+
+.location-section {
+  width: 100%;
+  min-height: 355px;
+  display: flex;
+  background-color: #f4f4f4;
+  overflow: hidden;
+}
+
+.location-content {
+  width: 50%;
+  padding: 55px 65px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.location-content h2 {
+  margin: 0 0 24px;
+  font-size: 34px;
+  font-weight: 700;
+  color: #333333;
+}
+
+.location-content p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #666666;
+  margin: 0 0 12px;
+  max-width: 450px;
+}
+
+.location-content p:last-child {
+  margin-bottom: 0;
+}
+
+.location-map {
+  width: 50%;
+  min-height: 355px;
+  overflow: hidden;
+}
+
+.location-map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 355px;
+  display: block;
+  filter: grayscale(100%);
+  border: none;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 940px) {
+
+  .truck-header-inner {
+    width: min(100% - 32px, 1110px);
+  }
+
+  .truck-topbar {
+    grid-template-columns: 1fr 1fr;
+    padding: 8px 0;
+  }
+
+  .truck-info {
+    padding: 5px 10px;
+  }
+
+  .truck-phone {
+    grid-column: 1 / -1;
+    justify-content: flex-start;
+    padding-left: 10px;
+  }
+
+  .truck-mainnav {
+    min-height: 70px;
+    flex-wrap: wrap;
+    position: relative;
+    padding: 12px 0 0;
+  }
+
+  .truck-menu-toggle {
+    display: block;
+    margin-left: auto;
+  }
+
+  .truck-navlinks {
+    display: none;
+    flex: 0 0 100%;
+    order: 3;
+    width: 100%;
+    margin: 0;
+    padding: 8px 0 18px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .truck-navlinks.is-open {
+    display: flex;
+  }
+
+  .truck-navlinks li {
+    width: 100%;
+  }
+
+  .truck-navlinks a {
+    display: block;
+    width: 100%;
+    padding: 12px 2px;
+    border-top: 1px solid #f0f0f0;
+  }
+
+  .truck-call-btn {
+    order: 4;
+    margin: 0 0 12px;
+    width: 100%;
+  }
+}
+
+/* ================= TABLET AND MOBILE ================= */
+
 @media (max-width: 760px) {
+
   .hero,
   .hero-container {
     min-height: auto;
@@ -514,9 +541,7 @@ a {
   .service-card {
     min-height: 220px;
   }
-}
 
-@media (max-width: 760px) {
   .about-section {
     padding: 56px 0;
   }
@@ -525,9 +550,59 @@ a {
     grid-template-columns: 1fr;
     gap: 32px;
   }
+
+  .location-section {
+    flex-direction: column;
+  }
+
+  .location-content {
+    width: 100%;
+    padding: 40px 25px;
+  }
+
+  .location-content h2 {
+    font-size: 28px;
+  }
+
+  .location-map {
+    width: 100%;
+    min-height: 300px;
+  }
+
+  .location-map iframe {
+    min-height: 300px;
+  }
 }
 
+/* ================= SMALL MOBILE ================= */
+
 @media (max-width: 520px) {
+
+  .truck-header-inner {
+    width: calc(100% - 24px);
+  }
+
+  .truck-topbar {
+    grid-template-columns: 1fr;
+  }
+
+  .truck-info + .truck-info {
+    border-left: 0;
+  }
+
+  .truck-info {
+    padding-left: 4px;
+  }
+
+  .truck-phone {
+    grid-column: auto;
+  }
+
+  .truck-brand img {
+    width: 180px;
+    height: 41px;
+  }
+
   .about-section {
     padding: 44px 0;
   }
@@ -544,5 +619,335 @@ a {
 
   .about-logos img {
     height: 84px;
+  }
+}
+
+
+
+
+
+
+
+
+/* PHOTO GALLERY SECTION */
+
+.photo-gallery {
+    width: 100%;
+    padding: 35px 0 30px;
+    background: #ffffff;
+    text-align: center;
+    overflow: hidden;
+}
+
+.photo-gallery h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+/* GALLERY */
+
+.gallery-container {
+    width: 85%;
+    max-width: 900px;
+    height: 335px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+.gallery-container {
+    width: 85%;
+    max-width: 900px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-track {
+    display: flex;
+    height: 100%;
+    transition: transform 0.6s ease-in-out;
+}
+
+.gallery-slide {
+    min-width: 100%;
+    height: 100%;
+}
+
+.gallery-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    background: white;
+}
+/* ARROWS */
+
+.gallery-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 22px;
+    padding: 12px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.gallery-arrow:hover {
+    background: #254F9C;
+}
+
+.prev {
+    left: 15px;
+}
+
+.next {
+    right: 15px;
+}
+
+
+/* DOTS */
+.gallery-container {
+    touch-action: pan-y;
+    cursor: grab;
+}
+
+.gallery-container:active {
+    cursor: grabbing;
+}
+
+.gallery-dots {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 14px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background: #b7b6b6;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: #254F9C;
+    width: 14px;
+    border-radius: 5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .gallery-container {
+        width: 92%;
+        height: 240px;
+    }
+
+    .photo-gallery h2 {
+        font-size: 25px;
+    }
+}
+
+
+
+
+
+
+/* ===== TRUCK QUESTION SECTION ===== */
+
+.truck-question-section {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #edf1f7;
+}
+
+.truck-question-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 17, 30, 0.02) 0%,
+      rgba(5, 17, 30, 0.02) 100%
+    ),
+    url("./6a4c650b41c9186e8db49fd87b925cdf966c004f (1).jpg");
+  background-size: cover;
+  background-position: center 18%;
+  background-repeat: no-repeat;
+  transform: scaleX(-1);
+}
+
+.truck-question-overlay {
+  width: 100%;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  padding: 48px 20px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+}
+
+.truck-question-content {
+  width: 100%;
+  max-width: 1110px;
+  margin: auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* ===== FORM CARD ===== */
+
+.truck-question-form-card {
+  width: 342px;
+  min-height: 310px;
+  background: #ffffff;
+  padding: 32px 38px 28px;
+  border: 2px solid #4c60f5;
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.truck-question-form-card h2 {
+  margin: 0 0 12px;
+  font-size: 32px;
+  line-height: 1.12;
+  font-weight: 800;
+  color: #252525;
+}
+
+.truck-question-form-card p {
+  margin: 0 0 18px;
+  font-size: 11px;
+  line-height: 1.55;
+  color: #777777;
+}
+
+/* ===== FORM INPUTS ===== */
+
+.truck-question-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.truck-question-form input {
+  width: 100%;
+  height: 42px;
+  border: 1px solid #e7e9f5;
+  outline: none;
+  border-radius: 5px;
+  padding: 0 15px;
+  font-size: 14px;
+  background: #f2f3ff;
+  transition: 0.3s;
+  box-sizing: border-box;
+}
+
+.truck-question-form input:focus {
+  border-color: #4c62ff;
+  background: #ffffff;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+
+.truck-question-form button {
+  width: 100%;
+  height: 42px;
+  border: none;
+  border-radius: 5px;
+  background: #4c60f5;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.truck-question-form button:hover {
+  background: #3449df;
+}
+
+/* ===== TABLET RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+  .truck-question-section {
+    background: #edf1f7;
+  }
+
+  .truck-question-section::before {
+    width: 100%;
+    background-position: 50% center;
+  }
+
+  .truck-question-overlay {
+    padding: 40px 20px;
+  }
+
+  .truck-question-content {
+    justify-content: center;
+  }
+
+  .truck-question-form-card {
+    width: 100%;
+    max-width: 390px;
+    margin-left: 0;
+    padding: 28px 22px;
+  }
+
+  .truck-question-form-card h2 {
+    font-size: 29px;
+  }
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+
+@media (max-width: 480px) {
+
+  .truck-question-section {
+    min-height: 500px;
+  }
+
+  .truck-question-section::before {
+    background-position: 62% center;
+  }
+
+  .truck-question-overlay {
+    min-height: 500px;
+    padding: 30px 16px;
+  }
+
+  .truck-question-form-card {
+    padding: 25px 18px;
+    border-radius: 10px;
+  }
+
+  .truck-question-form-card h2 {
+    font-size: 27px;
+  }
+
+  .truck-question-form-card p {
+    font-size: 12px;
+  }
+
+  .truck-question-form input,
+  .truck-question-form button {
+    height: 46px;
   }
 }

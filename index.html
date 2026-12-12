@@ -23,7 +23,7 @@
           </svg>
           <span>Наш адрес:<br>г. Бишкек, ул. Ляляля 69</span>
         </div>
-
+        
         <div class="truck-info">
           <svg class="truck-info-icon" aria-hidden="true" viewBox="0 0 24 24">
             <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
@@ -58,9 +58,8 @@
 
         <ul class="truck-navlinks" id="truck-navlinks">
           <li><a href="#about">Это мы</a></li>
-          <li><a href="#why-us">Почему мы?</a></li>
-          <li><a href="#benefits">А вот поэтому</a></li>
-          <li><a href="#contacts">Контакты</a></li>
+<li><a href="#why-us">Почему мы?</a></li>
+<li><a href="#benefits">А вот поэтому</a></li>
         </ul>
 
         <a class="truck-call-btn" href="tel:+77085151518">
@@ -168,7 +167,6 @@
 
 <!-- SERVICES SECTION END -->
 
-
 <!-- ABOUT SECTION START -->
 
 <section class="about-section" id="about">
@@ -198,7 +196,141 @@
 </section>
 
 <!-- ABOUT SECTION END -->
+
+
+
+<!-- LOCATION / MAP SECTION -->
+<section class="location-section">
+
+    <div class="location-content">
+<h2>Где мы?</h2>
+        <p>
+            Our truck service center is dedicated to providing
+            reliable and professional services for all types
+            of heavy vehicles.
+        </p>
+
+        <p>
+            Visit us for expert maintenance, repairs and
+            quality truck servicing.
+        </p>
+
+        <p>
+            We are always ready to help you keep your
+            vehicles running smoothly.
+        </p>
+    </div>
+
+    <div class="location-map">
+        <iframe
+            src="https://maps.google.com/maps?q=Zurich%20Switzerland&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+</section>
+
 </main>
+
+
+
+
+
+
+
+<!-- PHOTO GALLERY SECTION -->
+<section class="photo-gallery">
+
+    <h2>Фоточки</h2>
+
+    <div class="gallery-container">
+
+        <div class="gallery-track" id="galleryTrack">
+
+            <div class="gallery-slide">
+                <img src="https://images.unsplash.com/photo-1571989928541-674d0cf46c4a?q=80&w=882&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Truck Service">
+            </div>
+
+            <div class="gallery-slide">
+                <img src="https://images.unsplash.com/photo-1780172168747-de0ec68b6724?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Truck Service">
+            </div>
+
+            <div class="gallery-slide">
+                <img src="https://cdn-trans.info/uploads/2021/10/9a9066da7f2365d7ae94cdfc373-1024x544.jpg" alt="Truck Service">
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <div class="gallery-dots" id="galleryDots">
+        <span class="dot active" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+    </div>
+
+</section>
+
+
+
+
+
+<!-- QUESTIONS / CONTACT SECTION -->
+<section class="truck-question-section">
+  <div class="truck-question-overlay">
+
+    <div class="truck-question-content">
+
+
+      <!-- RIGHT SIDE FORM -->
+      <div class="truck-question-form-card">
+        <h2>Остались<br>вопросы?</h2>
+
+        <p>
+          Оставьте свои контактные данные,
+          и мы свяжемся с вами в ближайшее время.
+        </p>
+
+        <form class="truck-question-form">
+
+          <input
+            type="text"
+            name="name"
+            placeholder="Имя"
+            aria-label="Имя"
+            required
+          >
+
+          <input
+            type="tel"
+            name="phone"
+            placeholder="Номер телефона"
+            aria-label="Номер телефона"
+            required
+          >
+
+          <button type="submit">
+            Отправить
+          </button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
 <script src="script.js"></script>
 </body>
 </html>
