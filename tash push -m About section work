@@ -1,0 +1,16 @@
+[1mdiff --git a/index.html b/index.html[m
+[1mindex 2d739ed..6b6014d 100644[m
+[1m--- a/index.html[m
+[1m+++ b/index.html[m
+[36m@@ -162,6 +162,10 @@[m
+ </section>[m
+ [m
+ <!-- SERVICES SECTION END -->[m
+[32m+[m
+[32m+[m
+[32m+[m
+[32m+[m
+ <script src="script.js"></script>[m
+ </body>[m
+ </html>[m
+\ No newline at end of file[m
