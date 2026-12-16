@@ -348,7 +348,7 @@ a {
 .hero-title {
   font-size: clamp(34px, 4.5vw, 60px);
   font-weight: 700;
-  line-height: 76px;
+  line-height: 1.27;
   letter-spacing: -1.5px;
   color: var(--text);
   margin: 0 0 22px;
@@ -372,17 +372,17 @@ a {
 }
 
 .hero-image-wrapper {
-  width: 100%;
+  width: calc(100% + max(16px, (100vw - 1110px) / 2));
   min-width: 0;
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   align-items: center;
 }
 
 .hero-image {
   display: block;
   width: 100%;
-  max-width: 650px;
+  max-width: 760px;
   height: auto;
   object-fit: contain;
 }
@@ -394,16 +394,6 @@ a {
   .hero-container {
     grid-template-columns: 0.9fr 1.1fr;
     gap: 35px;
-  }
-
-  .hero-image-wrapper {
-    width: 100%;
-    justify-content: flex-end;
-  }
-
-  .hero-image {
-    width: 100%;
-    max-width: 760px;
   }
 
 }
