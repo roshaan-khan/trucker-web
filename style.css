@@ -319,6 +319,7 @@ a {
   min-height: 52px;
 }
 
+
 /* ================= HERO SECTION ================= */
 
 .hero {
@@ -444,11 +445,148 @@ a {
 
 
 
+/* ================= SERVICES SECTION ================= */
 
+.services-section {
+  padding: 72px 0;
+  background: #ffffff;
+}
 
+/* SERVICES HEADING */
 
-/* ================= ABOUT SECTION ================= */
+.services-heading {
+  max-width: 540px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
 
+.services-heading h2 {
+  margin: 0 0 14px;
+  color: var(--text);
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.services-heading p {
+  margin: 0;
+  color: #666666;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* SERVICES GRID */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 36px;
+  row-gap: 32px;
+}
+
+/* SERVICE CARD */
+
+.service-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  min-width: 0;
+  height: 287px;
+  overflow: hidden;
+  border: none;
+  border-radius: 9px;
+  background: #f4f6fa;
+}
+
+/* CARD CONTENT */
+
+.service-content {
+  position: relative;
+  z-index: 1;
+  width: 55%;
+  padding: 24px 0 24px 24px;
+}
+
+.service-content h3 {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.service-content p {
+  margin: 0;
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* CARD IMAGES */
+
+.service-card img {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: block;
+  width: 45%;
+  height: 85%;
+  object-fit: contain;
+  object-position: right bottom;
+  mix-blend-mode: multiply;
+}
+
+/* TABLET */
+
+@media (max-width: 940px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    height: 287px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .services-section {
+    padding: 44px 0;
+  }
+
+  .services-heading {
+    margin-bottom: 28px;
+  }
+
+  .services-heading h2 {
+    font-size: 30px;
+  }
+
+  .services-heading p {
+    font-size: 16px;
+  }
+
+  .service-card {
+    height: 260px;
+  }
+
+  .service-content {
+    width: 58%;
+    padding: 20px 0 20px 18px;
+  }
+
+  .service-content h3 {
+    font-size: 20px;
+  }
+
+  .service-content p {
+    font-size: 14px;
+  }
+
+  .service-card img {
+    width: 43%;
+    height: 70%;
+  }
+}
 .about-section {
   padding: 72px 0;
   background: #ffffff;
@@ -572,5 +710,4 @@ a {
   }
 
 }
-
 
