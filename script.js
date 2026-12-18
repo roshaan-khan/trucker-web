@@ -65,3 +65,26 @@ if (gallery) {
     isDragging = false;
   });
 }
+
+
+
+
+// CONTACT FORM
+const truckQuestionForm = document.querySelector(".truck-question-form");
+const truckFormMessage = document.querySelector(".truck-form-message");
+
+if (truckQuestionForm && truckFormMessage) {
+  truckQuestionForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    if (!truckQuestionForm.checkValidity()) {
+      truckQuestionForm.reportValidity();
+      return;
+    }
+
+    truckFormMessage.textContent =
+      "Спасибо! Ваша заявка принята.";
+
+    truckQuestionForm.reset();
+  });
+}
