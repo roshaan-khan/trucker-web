@@ -1064,3 +1064,128 @@ a {
     height: 66px;
   }
 }
+
+
+
+
+/* ===== TRUCK FOOTER SECTION ===== */
+
+.truck-footer {
+  width: 100%;
+  background: #151515;
+  color: #ffffff;
+  padding: 44px 0 0;
+}
+
+.truck-footer-container {
+  display: grid;
+  grid-template-columns: 1.05fr 1.05fr 1.25fr 1.1fr;
+  column-gap: 35px;
+  align-items: start;
+  padding-bottom: 48px;
+}
+
+.truck-footer-brand {
+  display: inline-block;
+  border-top: 1px solid #ffffff;
+  border-bottom: 1px solid #ffffff;
+  padding: 5px 0;
+}
+
+.truck-footer-brand img {
+  display: block;
+  width: 200px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.truck-footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.truck-footer-column h3 {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 16px;
+}
+
+.truck-footer-column a {
+  color: #eeeeee;
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 8px;
+  transition: color 0.3s ease;
+}
+
+.truck-footer-column a:hover {
+  color: var(--blue);
+}
+
+.truck-footer-column .truck-footer-icon-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.truck-footer-icon-link svg {
+  width: 23px;
+  height: 23px;
+  min-width: 23px;
+  fill: #ffffff;
+}
+.truck-footer-bottom {
+  border-top: 1px solid #303030;
+  padding: 17px 0 18px;
+}
+
+.truck-footer-bottom p {
+  color: #bdbdbd;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .truck-footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 25px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .truck-footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 15px;
+  }
+
+  .truck-footer-brand img {
+    width: 160px;
+    height: 40px;
+  }
+
+  .truck-footer-column h3 {
+    font-size: 18px;
+  }
+
+  .truck-footer-column a {
+    font-size: 14px;
+    white-space: normal;
+  }
+
+  .truck-footer-bottom p {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 350px) {
+  .truck-footer-container {
+    grid-template-columns: 1fr;
+  }
+}
