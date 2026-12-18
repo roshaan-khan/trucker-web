@@ -817,10 +817,10 @@ a {
   text-align: center;
   overflow: hidden;
 }
-
 .photo-gallery h2 {
   margin: 0 0 25px;
   color: #333333;
+  font-size: 48px;
 }
 
 .gallery-container {
